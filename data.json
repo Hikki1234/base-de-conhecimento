@@ -1,0 +1,32 @@
+[
+  {
+    "nome": "Monster Hunter 4 Ultimate",
+    "descrição": "Esta versão aprimorada introduziu a jogabilidade vertical robusta e novos tipos de monstros, focando intensamente na história e exploração. É considerado por muitos fãs um dos melhores títulos da era portátil.",
+    "ano": "2015",
+    "link": "https://www.nintendo.com/games/detail/monster-hunter-4-ultimate-3ds/"
+  },
+  {
+    "nome": "Monster Hunter: World",
+    "descrição": "Revolucionou a série com mapas abertos, transições sem tela de carregamento e gráficos modernos, atraindo uma vasta nova audiência global e elevando o padrão de qualidade da franquia.",
+    "ano": "2018",
+    "link": "https://www.monsterhunter.com/world/"
+  },
+  {
+    "nome": "Iceborne",
+    "descrição": "Expansão massiva de Monster Hunter: World que adicionou a nova região gélida de Hoarfrost Reach, o ranking Mestre (Master Rank) e a nova mecânica de gancho 'Clutch Claw', estendendo o endgame significativamente.",
+    "ano": "2019",
+    "link": "https://www.monsterhunter.com/world-iceborne/"
+  },
+  {
+    "nome": "Monster Hunter Rise",
+    "descrição": "Desenvolvido para o Nintendo Switch, ele introduziu o Wirebug para movimentação rápida e combate aéreo, além dos companheiros Palamutes e as grandes missões de defesa de fortaleza conhecidas como Rampage Quests.",
+    "ano": "2021",
+    "link": "https://www.monsterhunter.com/rise/"
+  },
+  {
+    "nome": "Sunbreak",
+    "descrição": "A grande expansão de Rise. Trouxe o ranking Mestre (Master Rank), o novo posto de Elgado, e novas mecânicas de 'Switch Skill Swap' para uma profundidade de combate ainda maior, introduzindo monstros inspirados em terror gótico.",
+    "ano": "2022",
+    "link": "https://www.monsterhunter.com/rise-sunbreak/"
+  }
+]
